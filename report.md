@@ -3,7 +3,7 @@
 - 仓库：https://github.com/wulinjun007/chat-29-pet-memorial-kit
 - 线上：https://wulinjun007.github.io/chat-29-pet-memorial-kit/
 - 视觉风格：植物标本台纸 · 押花（米白棉浆台纸、亚麻贴条斜贴固定、棕褐标本墨、褪色叶绿与押花粉、采集标签框（细双线、编号、日期栏），没有渐变色块）
-- 生成时间：2026-12-17 17:10（上海时间）
+- 生成时间：2026-12-17 17:29（上海时间）
 
 ## 01 需求
 
@@ -227,6 +227,8 @@ cd trials && node t3_render_print.js  # 输出 trials/out/print-A4.pdf
 | t3 相册排版 vs justified-layout 4.1.0 | 200 组 2328 个框，最大差 0 | trials/t3_justify.json |
 | t3 resvg-js 300 dpi 渲染 + pdf-lib A4 拼版 | 4 种尺寸像素全部符合；PDF 1 页 841.89×595.28 pt | trials/t3_render_print.json |
 | t5 页面与工具（本地，Chromium） | 32/32 通过 | trials/t5_result.json |
+| t5 页面与工具（线上地址） | 32/32 通过 | trials/t5_live_result.json |
+| curl -sI 线上全部文件 | 55/55 返回 200 | trials/head_check.txt |
 
 ### 需要你确认或操作
 
