@@ -1,6 +1,6 @@
 {
  "base": "http://127.0.0.1:47129/",
- "at": "2026-12-17T09:10:03.403Z",
+ "at": "2026-12-17T17:38:33.518Z",
  "passed": 32,
  "total": 32,
  "checks": [
@@ -47,7 +47,7 @@
   {
    "name": "下载 PNG（300 dpi）",
    "ok": true,
-   "detail": "memorial-P07-温暖-v.png 140393B"
+   "detail": "memorial-P07-温暖-v.png 132236B"
   },
   {
    "name": "放了照片但没勾使用权：提示，并且仍用草图",
@@ -137,12 +137,12 @@
   {
    "name": "全部图片加载成功",
    "ok": true,
-   "detail": "23 张"
+   "detail": "2 张"
   },
   {
    "name": "axe（WCAG 2.1 AA）0 项违规",
    "ok": true,
-   "detail": "通过 32 条规则"
+   "detail": "通过 38 条规则"
   },
   {
    "name": "没有 JS 报错",

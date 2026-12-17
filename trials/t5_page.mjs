@@ -1,9 +1,13 @@
 // t5：页面与纪念卡工作台检查。node t5_page.mjs <baseUrl> <out.json> [shotDir]
-import { chromium } from "playwright-core"; import fs from "node:fs"; import { createRequire } from "node:module";
+// 浏览器：环境变量 PM_CHROME 指定可执行文件；不指定时依次找 Playwright 缓存里的 Chromium（macOS arm64 / Linux x64）。
+import { chromium } from "playwright-core"; import fs from "node:fs"; import { createRequire } from "node:module"; import { execFileSync } from "node:child_process";
 const require = createRequire(import.meta.url); const PM = require("../lib/core.js");
 const base = process.argv[2] || "http://127.0.0.1:47129/"; const outF = process.argv[3] || "t5_result.json"; const shots = process.argv[4];
 const photo = new URL("./exif-gps-sample.jpg", import.meta.url).pathname;
-const browser = await chromium.launch({ executablePath: process.env.HOME + "/.cache/ms-playwright/chromium-1259/chrome-linux64/chrome" });
+if (!fs.existsSync(photo)) execFileSync("python3", [new URL("./make_exif_sample.py", import.meta.url).pathname]);
+const CHROME = [process.env.PM_CHROME, process.env.HOME + "/Library/Caches/ms-playwright/chromium-1259/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing", process.env.HOME + "/.cache/ms-playwright/chromium-1259/chrome-linux64/chrome"].filter(Boolean).find(p => fs.existsSync(p));
+if (!CHROME) { console.error("找不到 Chromium：请设置环境变量 PM_CHROME 指向浏览器可执行文件"); process.exit(2); }
+const browser = await chromium.launch({ executablePath: CHROME });
 const checks = []; const ok = (name, cond, detail) => checks.push({ name, ok: !!cond, detail: detail === undefined ? "" : String(detail) });
 const host = new URL(base).host;
 async function open(w, h) {

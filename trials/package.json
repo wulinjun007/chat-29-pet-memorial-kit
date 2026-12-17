@@ -1,0 +1,18 @@
+{
+  "name": "chat-29-pet-memorial-kit-trials",
+  "private": true,
+  "description": "试跑与测试脚本的依赖：t1 纯 node；t3 对照 justified-layout、用 resvg-js 与 pdf-lib 渲染拼版；t5 用 playwright-core + axe-core 检查页面",
+  "scripts": {
+    "t1": "node t1_core.js",
+    "t3:justify": "node t3_justify.js",
+    "t3:print": "node t3_render_print.js",
+    "t5": "node t5_page.mjs http://127.0.0.1:47129/ t5_result.json"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "axe-core": "4.10.3",
+    "justified-layout": "4.1.0",
+    "pdf-lib": "1.17.1",
+    "playwright-core": "1.62.1"
+  }
+}

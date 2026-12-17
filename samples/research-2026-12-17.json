@@ -1,0 +1,119 @@
+{
+ "queried_at": "2026-12-17",
+ "note": "Apple 风改版时补的三组调研。星数、许可证、提交日期来自 GitHub 搜索与仓库接口；全球内容逐条用浏览器打开原页面读正文，只收录在页面上读到的内容。电话与开放时间以对方官网为准。",
+ "same_topic_method": "用 24 组关键词在 GitHub 搜索（pet memorial、pet loss、pet grief、pet funeral、pet cremation、memorial card、宠物纪念 等），按星数排序后人工筛出与「宠物纪念」直接相关的公开仓库。",
+ "same_topic": [
+  {"repo": "kiki-lgtm-dot/afterglow-garden", "stars": 12, "license": "MIT", "pushed": "2026-09-02", "what": "留光花园：本地优先、尊重退出权的私人宠物纪念花园。仓库自述处于「产品概念与研究准备阶段」，没有可下载的 App。", "take": "产品原则与本站一致：用户主动进入、不主动弹纪念入口、本地优先、不拿签到和周年提醒制造负罪感"},
+  {"repo": "SamurAIGPT/ai-pet-portrait", "stars": 5, "license": "未声明", "pushed": "2026-08-02", "what": "开源 AI 宠物画像生成器：Next.js 的 SaaS 模板，接付费图像接口。", "take": "本站明确不做的方向：AI 自动画某只宠物，授权和「像不像」都说不清"},
+  {"repo": "xeronm/pets-memorial", "stars": 3, "license": "GPL-3.0", "pushed": "2026-02-07", "what": "TON 链上的宠物纪念 NFT 合约（TEP-62 标准，带链上元数据和捐赠机制）。", "take": "另一条路线：把纪念放到链上。本站选的是不上云、不连链"},
+  {"repo": "seirah-yang/petloss_chatbot", "stars": 1, "license": "未声明", "pushed": "2025-11-08", "what": "韩语端侧共情聊天机器人：KoELECTRA 识别情绪，KoGPT2 生成安慰、鼓励、回忆型三类回应。", "take": "按情绪给三类回应，思路同本站的「温暖 / 怀旧 / 欣慰」"},
+  {"repo": "whiteclover0542/PetLoss_Care_LLM", "stars": 0, "license": "未声明", "pushed": "2026-08-28", "what": "韩国集训团队项目「彩虹桥」的 LLM 引擎：危机检测、追悼留言生成、RAG 与 LLM 评估。", "take": "AI 写安慰话之前先查自杀自伤信号，安全提示优先于生成。本站的做法更简单：不自动生成"},
+  {"repo": "pokmmm/pet-loss-resources", "stars": 0, "license": "未声明", "pushed": "2026-12-08", "what": "维护中的宠物离世支持资源清单：哀伤组织、头 48 小时怎么办、后事与费用。", "take": "用来交叉核对下面「能找谁说」里的机构"},
+  {"repo": "hajsell/memorial_cards", "stars": 0, "license": "未声明", "pushed": "2026-05-30", "what": "Python 桌面小工具，生成可打印的纪念卡 PDF（波兰语界面）。", "take": "输出形态最接近：都是可打印的卡"},
+  {"repo": "WhiskerTrails/PMW", "stars": 0, "license": "未声明", "pushed": "2025-07-26", "what": "宠物离世哀伤支持网络。", "take": "社区型支持，和本站「自己做一张卡」互补"}
+ ],
+ "global": {
+  "checked_at": "2026-12-17",
+  "method": "逐条打开原页面核对，只收录读到的内容。",
+  "support": [
+   {"name": "Tufts Pet Loss Support Helpline", "zh": "塔夫茨大学兽医学院 · 宠物离世支持热线", "region": "美国", "fact": "周一至周四 18–21 点（美国东部时间）有人接听，其余时间留语音信箱，下一次值班回拨。", "phone": "508-839-7966", "url": "https://vet.tufts.edu/pet-loss-support-hotline", "source": "vet.tufts.edu"},
+   {"name": "Blue Cross Pet Loss Support", "zh": "英国蓝十字 · 宠物离世支持线", "region": "英国", "fact": "每天 8:30–20:30 接听（仅英国境内），免费且保密，也可以发邮件。", "phone": "0800 096 6606", "url": "https://www.bluecross.org.uk/pet-loss", "source": "bluecross.org.uk"},
+   {"name": "APLB", "zh": "美国宠物离世与哀伤协会", "region": "美国", "fact": "1999 年成立的非营利组织；免费会员可以进聊天室，由受过训练的主持人带领。他们把宠物离世的悲伤称为「不被承认的悲伤」。", "phone": "", "url": "https://www.aplb.org/support/", "source": "aplb.org"}
+  ],
+  "wording_use": [
+   {"text": "承认这份难过：「为一只宠物悲伤得很厉害，是正常而自然的。」", "src": "《应对宠物离世的十条建议》，Tufts 热线页面推荐", "url": "http://www.pet-loss.net/"},
+   {"text": "陪着就好：一个愿意听的人，一个可以靠着哭的肩膀。", "src": "IAOPCC「Support a Friend」", "url": "https://www.iaopc.com/page/support-friend"},
+   {"text": "寄一张慰问卡、送花，或以离世宠物的名义给动物救助机构捐款。IAOPCC 说这是「很受感激的心意」。", "src": "IAOPCC「Support a Friend」", "url": "https://www.iaopc.com/page/support-friend"},
+   {"text": "给宠物写一封信，把想说的话、想一起度过的一天写下来。", "src": "The Humane Society of the United States", "url": "https://www.humanesociety.org/resources/coping-death-your-pet"}
+  ],
+  "wording_avoid": [
+   {"text": "别替对方定义感受，也别笑这份悲伤「太夸张」。", "src": "《应对宠物离世的十条建议》", "url": "http://www.pet-loss.net/"},
+   {"text": "别劝「再养一只就好了」：新动物替代不了走掉的那只，仓促决定对谁都不公平。", "src": "The Humane Society of the United States", "url": "https://www.humanesociety.org/resources/coping-death-your-pet"},
+   {"text": "别对孩子说「宠物走丢了」：孩子走不完哀伤的过程，知道真相后会觉得被欺骗。", "src": "The Humane Society of the United States", "url": "https://www.humanesociety.org/resources/coping-death-your-pet"}
+  ],
+  "places": [
+   {"name": "Hartsdale Pet Cemetery", "region": "美国 · 纽约州", "fact": "1896 年建立，安葬超过 8 万只动物，是美国最大、也最古老的宠物墓园。", "url": "https://en.wikipedia.org/wiki/Hartsdale_Pet_Cemetery", "source": "Wikipedia"},
+   {"name": "Cimetière des Chiens", "region": "法国 · 阿尼耶塞纳河畔", "fact": "1899 年建立的狗狗墓园，位于巴黎近郊。", "url": "https://en.wikipedia.org/wiki/Cimeti%C3%A8re_des_Chiens", "source": "Wikipedia"},
+   {"name": "National Pet Memorial Day", "region": "美国发起", "fact": "九月第二个星期日。IAOPCC 于 1971 年把它定为国家纪念日。", "url": "https://www.iaopc.com/national-pet-memorial-day", "source": "iaopc.com"}
+  ],
+  "standards": [
+   {"name": "IAOPCC", "region": "国际", "fact": "国际宠物墓园与火化场协会：1971 年成立的非营利组织，会员分布在 17 个以上的国家，认证标准超过 450 条。", "url": "https://www.iaopc.com/", "source": "iaopc.com"},
+   {"name": "APPCC", "region": "英国", "fact": "英国私营宠物墓园与火化场协会：会员遵守同一套行为准则；建议主人先问清由谁处理、在哪里处理、流程是什么。", "url": "https://appcc.org.uk/helpful-advice/", "source": "appcc.org.uk"}
+  ],
+  "culture": [
+   {"name": "《彩虹桥》", "fact": "1959 年，苏格兰少女 Edna Clyne-Rekhy 为悼念爱犬 Major 写下这段散文。作者是谁争论了几十年，2023 年 2 月《国家地理》报道确认。", "url": "https://en.wikipedia.org/wiki/Rainbow_Bridge_(pets)", "source": "Wikipedia"}
+  ],
+  "market": [
+   {"name": "APPA", "fact": "美国宠物行业支出 2025 年实际为 1,580 亿美元（2018 年为 910 亿），2026 年预计 1,650 亿美元。", "url": "https://www.americanpetproducts.org/industry-trends-and-stats", "source": "americanpetproducts.org"}
+  ],
+  "privacy": [
+   {"name": "Exif 里的定位", "fact": "带 GPS 的相机和手机默认把拍摄地点和时间写进照片的 Exif 标签，多数人并不知道；GitHub 会原样保留这些标签，包括位置。", "url": "https://en.wikipedia.org/wiki/Exif", "source": "Wikipedia · Exif"}
+  ]
+ },
+ "design": {
+  "queried_at": "2026-12-17",
+  "top50_method": "用 13 组关键词在 GitHub 搜索（design system、ui components、shadcn、design tokens、css animation 等），合并去重后按星数排序，去掉模板、脚手架和纯清单类仓库（规范格式类的两个保留）。",
+  "top50": [
+   ["VoltAgent/awesome-design-md", 141860, "各品牌 DESIGN.md 设计规范文件合集"],
+   ["shadcn-ui/ui", 130869, "可组合的无障碍组件，默认值经过推敲"],
+   ["ant-design/ant-design", 100628, "企业级 UI 设计语言与 React 组件库"],
+   ["mui/material-ui", 99500, "实现 Material Design 的 React 组件库"],
+   ["tailwindlabs/tailwindcss", 99214, "原子化 CSS 框架"],
+   ["Semantic-Org/Semantic-UI", 50974, "语义化 UI 组件框架"],
+   ["saadeghi/daisyui", 43212, "基于 Tailwind 的组件库"],
+   ["tabler/tabler", 42268, "后台管理 UI 套件"],
+   ["vuetifyjs/vuetify", 41058, "Vue 组件框架"],
+   ["chakra-ui/chakra-ui", 40806, "Chakra 组件系统"],
+   ["motiondivision/motion", 36839, "React 与 JavaScript 动效库"],
+   ["meta/astryx", 36537, "可定制、面向智能体的设计系统"],
+   ["inkonchain/ink-kit", 36219, "链上应用的 React 组件库"],
+   ["floating-ui/floating-ui", 32975, "浮层定位与交互库"],
+   ["mantinedev/mantine", 32123, "功能完整的 React 组件库"],
+   ["google-labs-code/design.md", 30060, "给编码智能体描述视觉身份的 DESIGN.md 格式"],
+   ["tailwindlabs/headlessui", 28864, "无样式、无障碍的 UI 组件"],
+   ["TanStack/table", 28732, "表格与数据网格的无头 UI"],
+   ["alexpate/awesome-design-systems", 26578, "设计系统目录"],
+   ["mdbootstrap/mdb-ui-kit", 24220, "Bootstrap 5 与 Material UI 套件"],
+   ["Polymer/polymer", 21995, "Web Component 库"],
+   ["vueComponent/ant-design-vue", 21756, "基于 Ant Design 的 Vue 组件"],
+   ["microsoft/fluentui", 20474, "微软 Fluent UI"],
+   ["GeekyAnts/NativeBase", 20360, "React Native 与 Web 的移动优先组件"],
+   ["radix-ui/primitives", 19828, "无障碍 UI 原语"],
+   ["tusen-ai/naive-ui", 18644, "Vue 3 组件库"],
+   ["material-components/material-components-android", 17512, "Material Design 安卓组件（维护模式）"],
+   ["airyland/vux", 17436, "基于 Vue 与 WeUI 的移动端组件"],
+   ["material-components/material-components-web", 17019, "Material Design 网页组件"],
+   ["angular/material", 16366, "Angular 的 Material Design"],
+   ["adobe/react-spectrum", 16144, "Adobe Spectrum 的 React 实现"],
+   ["primefaces/primevue", 14448, "Vue UI 组件库"],
+   ["tamagui/tamagui", 14340, "React Native 与 Web 通用的样式与 UI 套件"],
+   ["primer/css", 13065, "GitHub 的设计系统 Primer 的 CSS 实现"],
+   ["primefaces/primeng", 12487, "Angular UI 组件库"],
+   ["creativetimofficial/ui", 12188, "开源组件与区块"],
+   ["jdan/98.css", 11669, "复刻旧版界面的设计系统"],
+   ["mui/base-ui", 11666, "无样式的无障碍组件"],
+   ["material-components/material-web", 11551, "Material Design 网页组件（新版）"],
+   ["cosscom/ui", 11354, "Cal.com 的设计系统"],
+   ["unovue/shadcn-vue", 10921, "shadcn/ui 的 Vue 移植"],
+   ["DouyinFE/semi-design", 10849, "抖音前端的 Semi Design"],
+   ["MudBlazor/MudBlazor", 10686, "Blazor 组件库"],
+   ["akveo/react-native-ui-kitten", 10668, "基于 Eva 的 React Native UI 库"],
+   ["vuematerial/vue-material", 9806, "Vue 的 Material Design 框架"],
+   ["carbon-design-system/carbon", 9704, "IBM 的 Carbon 设计系统"],
+   ["buefy/buefy", 9506, "基于 Bulma 的轻量 Vue UI"],
+   ["gabrielbull/react-desktop", 9465, "macOS 与 Windows 10 风格的 React 组件"],
+   ["themesberg/flowbite", 9419, "基于 Tailwind 的组件库"],
+   ["huntabyte/shadcn-svelte", 9289, "shadcn/ui 的 Svelte 移植"]
+  ],
+  "read": [
+   {"name": "appleslides.com", "what": "版式参考", "url": "https://appleslides.com/", "taken": "纯黑底；瓦片里嵌大小不一的子格；3 列等宽网格、16px 间距；12 / 16 / 24px 圆角；悬停 scale(1.01) 加 .3s ease；系统字体"},
+   {"name": "tailwindlabs/tailwindcss", "what": "默认过渡", "url": "https://github.com/tailwindlabs/tailwindcss/blob/main/packages/tailwindcss/theme.css", "taken": "默认过渡 150ms、cubic-bezier(.4,0,.2,1)；ease-out (0,0,.2,1)；ease-in (.4,0,1,1)"},
+   {"name": "material-components/material-web", "what": "M3 动效 token", "url": "https://github.com/material-components/material-web/blob/main/tokens/versions/latest/sass/_md-sys-motion.scss", "taken": "时长 short 50–200、medium 250–400、long 450–600ms；standard-decelerate (0,0,0,1)、standard-accelerate (.3,0,1,1)、emphasized-decelerate (.05,.7,.1,1)"},
+   {"name": "microsoft/fluentui", "what": "Fluent 动效 token", "url": "https://github.com/microsoft/fluentui/blob/master/packages/react-components/react-motion/library/src/motions/motionTokens.ts", "taken": "时长 50 / 100 / 150 / 200 / 250 / 300 / 400 / 500ms；curveDecelerateMid (0,0,0,1)；curveEasyEase (.33,0,.67,1)"},
+   {"name": "primer/primitives", "what": "GitHub 的 token", "url": "https://github.com/primer/primitives/blob/main/src/tokens/base/motion/easing.json5", "taken": "时长 50–1000ms；ease (.25,.1,.25,1) 用于悬停和微交互"},
+   {"name": "shadcn-ui/ui", "what": "圆角与暗色阶", "url": "https://github.com/shadcn-ui/ui/blob/main/apps/v4/app/globals.css", "taken": "--radius 基数 0.625rem，sm .6 / md .8 / lg 1 / xl 1.4 倍；暗色 background oklch(.145)、card .205、secondary .269、accent .371；边框白 10%"},
+   {"name": "radix-ui/colors", "what": "中性色阶", "url": "https://github.com/radix-ui/colors/blob/main/src/dark.ts", "taken": "gray 暗色 12 级：#111111 #191919 #222222 #313131 … #b4b4b4 #eeeeee"},
+   {"name": "Apple HIG · Motion", "what": "动效原则", "url": "https://developer.apple.com/design/human-interface-guidelines/motion", "taken": "动效要有目的、可选、简短精确；高频交互不加动效；不让人等动画播完"}
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+trials/node_modules/
+trials/out/
+trials/exif-gps-sample.jpg
+media/*.orig.jpg
+.DS_Store
