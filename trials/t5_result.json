@@ -1,0 +1,168 @@
+{
+ "base": "http://127.0.0.1:47129/",
+ "at": "2026-12-17T09:10:03.403Z",
+ "passed": 32,
+ "total": 32,
+ "checks": [
+  {
+   "name": "打开即有卡片预览，默认是构图草图",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "改名字，预览文字跟着变",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "切到「怀旧」：文字换版本，底色换成暮褐",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "切到横版卡 148×100",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "没填 {日期} 时提示占位符没填",
+   "ok": true,
+   "detail": "还有占位符没填：日期。下载的文件里会保留 {日期}。"
+  },
+  {
+   "name": "填上日期后提示消失、显示可以下载",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "下载 SVG：文件名带编号和情绪，内容是可编辑的 <text>",
+   "ok": true,
+   "detail": "memorial-P07-温暖-v.svg"
+  },
+  {
+   "name": "下载这套 JSON：含填好的文字",
+   "ok": true,
+   "detail": "set-P07.json"
+  },
+  {
+   "name": "下载 PNG（300 dpi）",
+   "ok": true,
+   "detail": "memorial-P07-温暖-v.png 140393B"
+  },
+  {
+   "name": "放了照片但没勾使用权：提示，并且仍用草图",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "勾选后照片进卡片，且原图的 EXIF（含 GPS）已去掉",
+   "ok": true,
+   "detail": "原图 EXIF=true，卡片里=false"
+  },
+  {
+   "name": "提示里说明去掉了拍摄信息",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "去掉照片后回到构图草图",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "刷新后名字和所选套数还在（只存本机）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "方向键能切换标签页",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "相册页一开始是空状态，下载按钮不可用",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "用 12 个空白框试排：12 个框、多行",
+   "ok": true,
+   "detail": "12 张排成 3 行。"
+  },
+  {
+   "name": "调高目标行高，行数随之变化",
+   "ok": true,
+   "detail": "12 张排成 5 行；超出一页，已整体缩小到 41%，建议减少张数或调低行高。"
+  },
+  {
+   "name": "下载相册页 SVG（A4 横版）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "源文件列表 30 套",
+   "ok": true,
+   "detail": "30"
+  },
+  {
+   "name": "按主题筛「告别」剩 6 套",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "搜索「雪」能找到",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "「用这套做卡」跳回纪念卡并选中这一套",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "下载全部 Markdown：30 个标题",
+   "ok": true,
+   "detail": "pet-memorial-30-sets.md"
+  },
+  {
+   "name": "验证只在最后一节 #verify",
+   "ok": true,
+   "detail": "s01,s02,s03,s04,tool,s06,s07,s08,s09,verify"
+  },
+  {
+   "name": "页面标注「AI 生成」和「来源：用户 Grok 对话，未独立核验」",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "全部图片加载成功",
+   "ok": true,
+   "detail": "23 张"
+  },
+  {
+   "name": "axe（WCAG 2.1 AA）0 项违规",
+   "ok": true,
+   "detail": "通过 32 条规则"
+  },
+  {
+   "name": "没有 JS 报错",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "不请求外部资源",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "没有 4xx/5xx",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "手机宽 390px 无横向溢出",
+   "ok": true,
+   "detail": "0px"
+  }
+ ]
+}

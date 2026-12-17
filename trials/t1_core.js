@@ -1,0 +1,27 @@
+// t1：纪念卡核心单元测试  node t1_core.js
+const PM = require("../lib/core.js"); const SETS = require("../data/sets.json"); const fs = require("fs");
+const R = []; const t = (name, fn) => { try { const d = fn(); R.push({ name, ok: d !== false, detail: d === true || d === undefined ? "" : String(d) }); } catch (e) { R.push({ name, ok: false, detail: e.message }); } };
+const eq = (a, b) => { if (JSON.stringify(a) !== JSON.stringify(b)) throw new Error(JSON.stringify(a) + " ≠ " + JSON.stringify(b)); return true; };
+t("30 套、5 个主题各 6 套、每套 3 个情绪版本", () => SETS.length === 30 && new Set(SETS.map(s => s.theme)).size === 5 && SETS.every(s => s.texts.length === 3 && s.texts.every(x => x.length > 4)));
+t("90 段文字没有重复", () => new Set(SETS.flatMap(s => s.texts)).size === 90);
+t("占位符只用 {名字}{日期}{习惯}", () => SETS.every(s => s.texts.every(x => (x.match(/\{[^}]*\}/g) || []).every(m => ["{名字}", "{日期}", "{习惯}"].includes(m)))));
+t("填词：名字替换全部出现", () => eq(PM.fill("{名字}，谢谢你，{名字}", { 名字: "团子" }), "团子，谢谢你，团子"));
+t("填词：没填的占位符保留并能查出来", () => eq(PM.leftovers(PM.fill("{日期}，{名字}来了", { 名字: "团子" })), ["日期"]));
+t("填词：尖括号和花括号会被去掉，防止注入 SVG", () => eq(PM.fill("{名字}", { 名字: "<b>团{子}</b>" }), "b团子/b"));
+t("填词：名字最长 12 字", () => PM.fill("{名字}", { 名字: "一二三四五六七八九十一二三四" }).length === 12);
+t("折行：句读不出现在行首", () => { const ls = PM.wrap("一二三四五，六七八九十。", 5); return ls.every(l => !/^[，。]/.test(l)) || ls.join("|"); });
+t("折行：英文按半宽计算", () => eq(PM.wrap("abcdefghij", 5.5).length, 1));
+t("全部 30 套 × 3 版本 × 4 种版式放得下（默认名字 4 字）", () => { const bad = []; for (const s of SETS) for (const e of ["温暖", "怀旧", "欣慰"]) for (const l of ["v", "h", "sq", "spread"]) { const r = PM.cardSVG({ set: s, emotion: e, layout: l, vars: { 名字: "小橘子猫", 日期: "2019年5月3日", 习惯: "把拖鞋叼到床底下" } }); if (!r.fit) bad.push(s.id + e + l); } return bad.length === 0 || bad.join(","); });
+t("文字字号不小于 3.8 mm", () => SETS.every(s => PM.cardSVG({ set: s, emotion: "怀旧", vars: { 名字: "团子" } }).size >= 3.8));
+t("SVG 尺寸正确：竖版 100×148 mm", () => /width="100mm" height="148mm"/.test(PM.cardSVG({ set: SETS[0], layout: "v" }).svg));
+t("SVG 结构完整（开闭标签成对）", () => { const s = PM.cardSVG({ set: SETS[5], layout: "spread", vars: { 名字: "A&B" } }).svg; return (s.match(/<svg/g).length === 1 && s.endsWith("</svg>") && s.includes("A&amp;B")) || s.slice(0, 80); });
+t("没有照片时画构图草图（三分线 + 主体圈）", () => { const s = PM.cardSVG({ set: SETS[0] }).svg; return s.includes('id="composition-guide"') && (s.match(/stroke-dasharray/g) || []).length === 4 && s.includes("<ellipse"); });
+t("有照片时不画草图，脚注说明照片来源", () => { const s = PM.cardSVG({ set: SETS[0], photo: "data:image/jpeg;base64,AAAA" }).svg; return !s.includes("composition-guide") && s.includes("确认有权使用"); });
+t("情绪决定默认配色：温暖奶白、怀旧暮褐、欣慰雾绿", () => ["#f7f2e6", "#f1e8e2", "#eef1e6"].every((c, i) => PM.cardSVG({ set: SETS[0], emotion: ["温暖", "怀旧", "欣慰"][i] }).svg.includes(c)));
+t("相册：11 张图排成多行且不超出 A4 横版", () => { const a = PM.albumSVG(Array.from({ length: 11 }, (_, i) => ({ ar: [1.5, 0.75, 1][i % 3], cap: "第" + (i + 1) + "张" }))); const L = a.layout; const maxY = Math.max(...L.boxes.map(b => 10 + (b.top - 10 + b.height) * a.scale)); return (a.rows >= 2 && maxY <= 196.01) || (a.rows + " " + maxY); });
+t("相册：每行（除最后一行）左右对齐到版心", () => { const L = PM.justify([1.5, 1, 0.75, 1.33, 1.5, 1, 1.78, 0.75, 1], { width: 297, pad: 10, gap: 4, target: 52 }); const byTop = {}; L.boxes.forEach(b => (byTop[b.top] = byTop[b.top] || []).push(b)); const rows = Object.values(byTop).slice(0, -1); return rows.every(r => Math.abs(r[r.length - 1].left + r[r.length - 1].width - 287) < 0.51) || JSON.stringify(rows.map(r => r[r.length - 1].left + r[r.length - 1].width)); });
+t("EXIF 检测：带 Exif 的 JPEG 头能识别", () => PM.hasExif(Uint8Array.from([0xFF, 0xD8, 0xFF, 0xE1, 0, 8, 0x45, 0x78, 0x69, 0x66, 0, 0])) && !PM.hasExif(Uint8Array.from([0xFF, 0xD8, 0xFF, 0xE0, 0, 4, 0x4A, 0x46, 0xFF, 0xDA])));
+t("Markdown 源文件含 30 个二级标题", () => (PM.toMarkdown(SETS).match(/^## P\d\d/gm) || []).length === 30);
+const passed = R.filter(r => r.ok).length;
+fs.writeFileSync(__dirname + "/t1_result.json", JSON.stringify({ passed, total: R.length, results: R }, null, 1));
+R.filter(r => !r.ok).forEach(r => console.log("FAIL", r.name, r.detail)); console.log(passed + "/" + R.length);

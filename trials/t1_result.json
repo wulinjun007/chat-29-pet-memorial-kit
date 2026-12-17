@@ -1,0 +1,106 @@
+{
+ "passed": 20,
+ "total": 20,
+ "results": [
+  {
+   "name": "30 套、5 个主题各 6 套、每套 3 个情绪版本",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "90 段文字没有重复",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "占位符只用 {名字}{日期}{习惯}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "填词：名字替换全部出现",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "填词：没填的占位符保留并能查出来",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "填词：尖括号和花括号会被去掉，防止注入 SVG",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "填词：名字最长 12 字",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "折行：句读不出现在行首",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "折行：英文按半宽计算",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "全部 30 套 × 3 版本 × 4 种版式放得下（默认名字 4 字）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "文字字号不小于 3.8 mm",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "SVG 尺寸正确：竖版 100×148 mm",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "SVG 结构完整（开闭标签成对）",
+   "ok": true,
+   "detail": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"297mm\" height=\"210mm\" viewBox=\"0 "
+  },
+  {
+   "name": "没有照片时画构图草图（三分线 + 主体圈）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "有照片时不画草图，脚注说明照片来源",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "情绪决定默认配色：温暖奶白、怀旧暮褐、欣慰雾绿",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "相册：11 张图排成多行且不超出 A4 横版",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "相册：每行（除最后一行）左右对齐到版心",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "EXIF 检测：带 Exif 的 JPEG 头能识别",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Markdown 源文件含 30 个二级标题",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

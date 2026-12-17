@@ -1,0 +1,55 @@
+<div class="tool-tabs" role="tablist" aria-label="纪念卡工具">
+<button role="tab" id="tab-a" aria-controls="pane-a" aria-selected="true">纪念卡</button>
+<button role="tab" id="tab-b" aria-controls="pane-b" aria-selected="false" tabindex="-1">相册页</button>
+<button role="tab" id="tab-c" aria-controls="pane-c" aria-selected="false" tabindex="-1">30 套源文件</button>
+</div>
+<div class="pane" id="pane-a" role="tabpanel" aria-labelledby="tab-a">
+ <div class="in-row">
+  <div class="ctrl">
+   <label class="lb" for="c-set">选一套</label><select id="c-set"></select>
+   <div class="row3">
+    <div><label class="lb" for="c-emo">情绪版本</label><select id="c-emo"><option>温暖</option><option>怀旧</option><option>欣慰</option></select></div>
+    <div><label class="lb" for="c-lay">版式</label><select id="c-lay"><option value="">按这套的默认</option><option value="v">竖版明信片 100×148</option><option value="h">横版卡 148×100</option><option value="sq">方形卡 120×120</option><option value="spread">相册对页 297×210</option></select></div>
+    <div><label class="lb" for="c-pal">配色</label><select id="c-pal"><option value="">跟情绪走</option><option value="cream">奶白</option><option value="sage">雾绿</option><option value="dusk">暮褐</option></select></div>
+   </div>
+   <fieldset class="vars"><legend>替换占位符</legend>
+    <label for="v-name">名字</label><input id="v-name" maxlength="12" value="团子" autocomplete="off">
+    <label for="v-date">日期</label><input id="v-date" maxlength="12" placeholder="例如 2019年5月3日" autocomplete="off">
+    <label for="v-habit">习惯</label><input id="v-habit" maxlength="14" placeholder="例如 把拖鞋叼到床底下" autocomplete="off">
+   </fieldset>
+   <div class="photo">
+    <label class="filebtn" for="c-photo">换成自己的照片<input type="file" id="c-photo" accept="image/jpeg,image/png,image/webp"></label>
+    <button type="button" id="b-nophoto">去掉照片</button>
+    <label class="chk"><input type="checkbox" id="c-rights"> 这张照片是我拍的，或已得到拍摄者 / 所有者同意</label>
+    <p class="hint">照片只在这台设备的浏览器里处理，不上传。载入时会重新编码，去掉拍摄信息（EXIF，可能含定位）。</p>
+   </div>
+  </div>
+  <div class="prev-wrap">
+   <div id="c-prev" class="prev" aria-live="polite"></div>
+   <ul id="c-msg" class="msgs" aria-live="polite"></ul>
+   <div class="row"><button type="button" class="btn-main" id="b-svg">下载 SVG（可编辑）</button><button type="button" id="b-png">下载 PNG（300 dpi）</button><button type="button" id="b-json">下载这套 JSON</button></div>
+  </div>
+ </div>
+</div>
+<div class="pane" id="pane-b" role="tabpanel" aria-labelledby="tab-b" hidden>
+ <div class="in-row">
+  <div class="ctrl">
+   <label class="filebtn" for="a-files">选几张照片（可多选）<input type="file" id="a-files" accept="image/jpeg,image/png,image/webp" multiple></label>
+   <button type="button" id="b-asample">用 12 个空白框试排</button>
+   <label class="chk"><input type="checkbox" id="a-rights"> 这些照片是我拍的，或已得到同意</label>
+   <label class="lb" for="a-target">目标行高 <output id="a-tv">52</output> mm</label><input type="range" id="a-target" min="36" max="90" step="2" value="52">
+   <label class="lb" for="a-title">页脚一行字</label><input id="a-title" maxlength="40" value="团子的第三年">
+   <p class="hint">排法：一行放几张由「目标行高 ± 25%」决定，每行左右对齐到版心；最后一行不拉伸。思路来自 flickr/justified-layout（MIT），t3 里逐框对过。</p>
+  </div>
+  <div class="prev-wrap">
+   <div id="a-prev" class="prev" aria-live="polite"><p class="empty">还没有照片。选几张，或先用空白框试排。</p></div>
+   <ul id="a-msg" class="msgs" aria-live="polite"></ul>
+   <div class="row"><button type="button" class="btn-main" id="b-asvg" disabled>下载相册页 SVG</button></div>
+  </div>
+ </div>
+</div>
+<div class="pane" id="pane-c" role="tabpanel" aria-labelledby="tab-c" hidden>
+ <div class="row"><label for="s-theme">主题</label><select id="s-theme"><option value="">全部</option></select><label for="s-q">搜索</label><input id="s-q" type="search" placeholder="标题或文字里的词"><span id="s-n" class="hint"></span></div>
+ <div class="tw" tabindex="0" role="region" aria-label="30 套源文件"><table><thead><tr><th>编号</th><th>标题</th><th>主题</th><th>温暖</th><th>怀旧</th><th>欣慰</th><th></th></tr></thead><tbody id="s-body"></tbody></table></div>
+ <div class="row"><button type="button" id="b-md">下载全部（Markdown）</button><button type="button" id="b-alljson">下载全部（JSON）</button></div>
+</div>

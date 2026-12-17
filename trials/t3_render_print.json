@@ -1,0 +1,57 @@
+{
+ "resvg": [
+  {
+   "id": "P01",
+   "layout": "v",
+   "width": 1181,
+   "height": 1748,
+   "expectW": 1181,
+   "expectH": 1748,
+   "inkRatio": 0.0677,
+   "lines": 2
+  },
+  {
+   "id": "P02",
+   "layout": "h",
+   "width": 1748,
+   "height": 1181,
+   "expectW": 1748,
+   "expectH": 1181,
+   "inkRatio": 0.0526,
+   "lines": 3
+  },
+  {
+   "id": "P03",
+   "layout": "sq",
+   "width": 1417,
+   "height": 1417,
+   "expectW": 1417,
+   "expectH": 1417,
+   "inkRatio": 0.062,
+   "lines": 2
+  },
+  {
+   "id": "P30",
+   "layout": "spread",
+   "width": 3508,
+   "height": 2480,
+   "expectW": 3508,
+   "expectH": 2480,
+   "inkRatio": 0.013,
+   "lines": 1
+  }
+ ],
+ "pdf": {
+  "pages": 1,
+  "widthPt": 841.89,
+  "heightPt": 595.28,
+  "expect": "841.89×595.28 pt（A4 横）",
+  "bytes": 110235,
+  "cards": 2,
+  "cropMarks": 16
+ },
+ "versions": {
+  "@resvg/resvg-js": "2.6.2",
+  "pdf-lib": "1.17.1"
+ }
+}

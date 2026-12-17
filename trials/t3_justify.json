@@ -1,0 +1,7 @@
+{
+ "cases": 200,
+ "boxes": 2328,
+ "maxAbsDiff": 0,
+ "containerHeightSame": 200,
+ "lib": "justified-layout 4.1.0"
+}
