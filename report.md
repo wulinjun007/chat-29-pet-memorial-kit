@@ -3,7 +3,7 @@
 - 仓库：https://github.com/wulinjun007/chat-29-pet-memorial-kit
 - 线上：https://wulinjun007.github.io/chat-29-pet-memorial-kit/
 - 视觉风格：Apple 风 bento · 纯黑底（参考 appleslides.com：纯黑底、瓦片里放大小不一的信息块、16px 等距网格、8–24px 四级圆角、系统字体、白色为主只保留一套语义色（绿=通过 / 橙=待核验 / 红=高风险 / 灰=推断），动效 token 取自 GitHub 星数最高的几套设计系统的源文件，遵守 prefers-reduced-motion），没有渐变色块）
-- 生成时间：2026-12-18 00:45（上海时间）· 2026-12-18 改版
+- 生成时间：2026-12-18 01:50（上海时间）· 2026-12-18 改版
 
 ## 01 需求
 
@@ -232,9 +232,9 @@ cd trials && node t3_render_print.js  # 输出 trials/out/print-A4.pdf
 | t1 核心单元测试（node） | 20/20 通过 | trials/t1_result.json |
 | t3 相册排版 vs justified-layout 4.1.0 | 200 组 2328 个框，最大差 0 | trials/t3_justify.json |
 | t3 resvg-js 300 dpi 渲染 + pdf-lib A4 拼版 | 4 种尺寸像素全部符合；PDF 1 页 841.89×595.28 pt | trials/t3_render_print.json |
-| t5 页面与工具（本地，Chromium） | 32/32 通过 | trials/t5_result.json |
+| t5 页面与工具（本地，Chromium） | 32/32 通过；另跑 axe 0 违规、320–1920 十档无横向溢出、关动效 / 关 JS 正常 | trials/t5_result.json |
 | t5 页面与工具（线上地址） | 32/32 通过 | trials/t5_live_result.json |
-| curl -sI 线上全部文件 | 55/55 返回 200 | trials/head_check.txt |
+| curl -sI 线上全部文件 | 41/41 返回 200 | trials/head_check.txt |
 
 ### 需要你确认或操作
 
